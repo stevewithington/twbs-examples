@@ -22,12 +22,12 @@
     "vue": "^3.3.9"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.0.2",
+    "@vitejs/plugin-vue": "^6.0.7",
     "eslint": "^8.56.0",
     "eslint-plugin-vue": "^9.19.2",
-    "sass": "^1.69.6",
+    "sass": "^1.101.0",
     "sass-loader": "^13.3.3",
-    "vite": "^5.0.4",
+    "vite": "^8.1.0",
     "vue-loader": "^17.4.2"
   }
 }
